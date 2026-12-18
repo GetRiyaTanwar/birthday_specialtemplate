@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFF5F8"/>
+      <stop offset="100%" stop-color="#FCE4EC"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg2)"/>
+  <path d="M300 175c24-38 78-30 78 14 0 44-78 86-78 86s-78-42-78-86c0-44 54-52 78-14z" fill="#F4A8BF" stroke="#D9728F" stroke-width="3"/>
+  <path d="M180 140l6 14 14 2-10 10 2 14-12-7-12 7 2-14-10-10 14-2z" fill="#D4AF7A"/>
+  <path d="M430 160l6 14 14 2-10 10 2 14-12-7-12 7 2-14-10-10 14-2z" fill="#D4AF7A"/>
+  <text x="300" y="380" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#5A303C">[FRIEND_PHOTO_02]</text>
+  <text x="300" y="420" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#8C5967">Another iconic photo of the birthday girl</text>
+</svg>
+

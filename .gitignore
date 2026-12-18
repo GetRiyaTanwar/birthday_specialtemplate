@@ -1,0 +1,27 @@
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+.vercel/
+*.local
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# ============================================================================
+# PRIVATE PERSONALIZATION (kept out of Git so this repo stays a clean template)
+# ============================================================================
+src/data/birthdayContent.local.js
+public/assets/personal/*
+!public/assets/personal/.gitkeep
+public/assets/audio/personal/*
+!public/assets/audio/personal/.gitkeep

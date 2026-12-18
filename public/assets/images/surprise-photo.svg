@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#FFF9FB"/>
+  <rect x="75" y="75" width="450" height="450" rx="30" fill="#FFEAF1" stroke="#E88CA5" stroke-width="3"/>
+  <path d="M300 180c20-32 64-24 64 12 0 36-64 70-64 70s-64-34-64-70c0-36 44-44 64-12z" fill="#E88CA5"/>
+  <text x="300" y="355" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#5A303C">[FINAL_SURPRISE_PHOTO]</text>
+  <text x="300" y="395" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#8C5967">Your extra special surprise image or voucher</text>
+</svg>
+

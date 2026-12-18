@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="favbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDFB"/>
+      <stop offset="50%" stop-color="#FFE8F0"/>
+      <stop offset="100%" stop-color="#FDE2C8"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#favbg)"/>
+  <path d="M300 165l18 52 54 2-43 34 15 53-44-31-44 31 15-53-43-34 54-2z" fill="#E4C18A" stroke="#C59B5F" stroke-width="3"/>
+  <text x="300" y="385" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#5A303C">[OUR_FAVOURITE_PICTURE]</text>
+  <text x="300" y="425" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#8C5967">The picture that lives rent-free in our hearts</text>
+</svg>
+
