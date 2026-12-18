@@ -344,10 +344,9 @@ function mergeContent(base, override) {
   return result;
 }
 
-const localModules =
-  typeof import.meta.glob === "function"
-    ? import.meta.glob("./birthdayContent.local.js", { eager: true })
-    : {};
+const localModules = import.meta.glob("./birthdayContent.local.js", {
+  eager: true,
+});
 
 const localOverride =
   Object.values(localModules)[0]?.localBirthdayContent ||
